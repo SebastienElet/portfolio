@@ -46,7 +46,7 @@ One run per format, one model and three formats without a usable reply cannot es
 
 [AGENTS.md](https://agents.md/) is ordinary Markdown without required fields, now governed by the Agentic AI Foundation under the Linux Foundation. I would use it to direct an agent to relevant decisions, without treating instructions as technically enforced rules.
 
-pstack's [`/show-me-your-work`](https://github.com/cursor/plugins/blob/main/pstack/skills/show-me-your-work/SKILL.md) specifies an append-only `decisions.tsv` or `.audit/<task-slug>.tsv`: time, phase, decision, reason, evidence and result. It is local by default. This is a task decision trail; pstack documents no ADR format or lifecycle.
+pstack's [`/why`](https://github.com/cursor/plugins/blob/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/skills/why/SKILL.md) asks the agent to reconstruct the rationale from commits and PR discussions, cite the authors, distinguish its own inferences and flag gaps in the record. Its [`/show-me-your-work`](https://github.com/cursor/plugins/blob/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/skills/show-me-your-work/SKILL.md) specifies an append-only `decisions.tsv` or `.audit/<task-slug>.tsv`: time, phase, decision, reason, evidence and result. It is local by default. These cover rationale retrieval and a task decision trail; I found no ADR format or lifecycle in that version.
 
 ## I would edit the existing ADR
 
