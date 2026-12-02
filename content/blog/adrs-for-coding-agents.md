@@ -17,6 +17,8 @@ tags = ["Engineering", "Coding agents"]
 
 I would keep a short account of the constraint, the choice and the trade-off. I would include rejected options when their rejection is worth remembering.
 
+Markdown and YAML can coexist: [MADR 4's template](https://github.com/adr/madr/blob/4.0.0/template/adr-template.md) puts optional YAML metadata above the Markdown body. I would keep context, alternatives and rationale in prose, and add YAML only when a tool needs fields such as a rule identifier, scope or check path. I would define and validate a schema for those fields; valid YAML alone would not prove that the implementation follows the rule.
+
 Tooling is a separate choice. [log4brains](https://raw.githubusercontent.com/thomvaill/log4brains/v1.1.0/README.md) publishes Git-managed Markdown ADRs as a searchable static site. Its customizable template defaults to MADR, without imposing a Markdown structure or numbering scheme. I would start with the files and add a publishing tool when I need it.
 
 ## Keep the decision current
@@ -33,4 +35,4 @@ I would use [AGENTS.md](https://agents.md/) to point to the relevant ADRs and ex
 
 pstack's [`/why`](https://github.com/cursor/plugins/blob/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/skills/why/SKILL.md) asks agents to read commits and PR discussions, cite the authors and distinguish inference from evidence. Its [`/show-me-your-work`](https://github.com/cursor/plugins/blob/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/skills/show-me-your-work/SKILL.md) prescribes an append-only task journal, local by default, recording decisions, reasons, evidence and results. Neither defines an ADR format or lifecycle.
 
-My default would be one Markdown file per decision, with a stable descriptive filename and short Context, Decision and Consequences sections. I would state each rule once, using structured fields when tooling needs to read it, and link to the check where the rule can be automated. The check should run in CI; the link alone is not evidence that the rule holds.
+My default would be one Markdown file per decision, with a stable descriptive filename and short Context, Decision and Consequences sections. I would state each rule once and link to the check where the rule can be automated. The check should run in CI; the link alone is not evidence that the rule holds.
