@@ -2,7 +2,7 @@
 title = "Keeping ADRs current for coding agents"
 description = "How I would keep ADRs short, findable and current for coding agents."
 date = 2026-12-01
-draft = true
+draft = false
 authors = ["Sébastien Elet"]
 
 [taxonomies]
